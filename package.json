@@ -1,0 +1,7 @@
+{
+  "name": "dsa",
+  "private": true,
+  "dependencies": {
+    "sm-crypto": "^0.3.13"
+  }
+}
